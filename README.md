@@ -8,7 +8,7 @@
 [![Node](https://img.shields.io/badge/node-%3E%3D18.0.0-brightgreen.svg)](package.json)
 [![React](https://img.shields.io/badge/react-18.3.1-61dafb.svg)](package.json)
 [![Vite](https://img.shields.io/badge/vite-5.4.8-646cff.svg)](package.json)
-[![License](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
+[![License](https://img.shields.io/badge/license-not_specified-lightgrey.svg)](#license)
 
 *Analyze, score, and optimize your developer portfolio, GitHub repositories, and resume against real-world technical recruiter standards with deterministic evidence and AI synthesis.*
 
@@ -305,4 +305,4 @@ Contributions are welcome! To contribute:
 
 ## License
 
-This project is licensed under the MIT License — see the [LICENSE](LICENSE) file for details.
+No `LICENSE` file is currently included in this repository.
