@@ -12,7 +12,7 @@
 
 *Analyze, score, and optimize your developer portfolio, GitHub repositories, and resume against real-world technical recruiter standards with deterministic evidence and AI synthesis.*
 
-[Live Demo](https://developer-portfolio-nu-rouge.vercel.app/) • [Features](#key-features) • [Architecture](#architecture--tech-stack) • [Getting Started](#getting-started) • [Scoring Engine](#scoring-engine--matrix) • [Security](#security--production-hardening)
+[Live Demo](https://dev-portfolio-checker.vercel.app/) • [Features](#key-features) • [Architecture](#architecture--tech-stack) • [Getting Started](#getting-started) • [Scoring Engine](#scoring-engine--matrix) • [Security](#security--production-hardening)
 
 </div>
 
