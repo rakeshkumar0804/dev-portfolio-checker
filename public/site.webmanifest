@@ -1,0 +1,17 @@
+{
+  "name": "PortfolioPulse — Developer Portfolio Health Checker",
+  "short_name": "PortfolioPulse",
+  "description": "AI-powered developer portfolio health checker. Analyze your GitHub, portfolio, and resume to see how you look to recruiters.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#020810",
+  "theme_color": "#020810",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
